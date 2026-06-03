@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Administrator\\.ohos\\config\\default_CloudGamesLauncher_sMtYjLPeWHio1-F5uDBLWgUxJfnEoUdkJ6W7hCRaezE=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BE1678629C4EE96D97E83515FA74269DE3DFC5B017046F8A3A2512B8468BEB7CAB1FE67BEF2EE27",
+          "profile": "C:\\Users\\Administrator\\.ohos\\config\\default_CloudGamesLauncher_sMtYjLPeWHio1-F5uDBLWgUxJfnEoUdkJ6W7hCRaezE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Administrator\\.ohos\\config\\default_CloudGamesLauncher_sMtYjLPeWHio1-F5uDBLWgUxJfnEoUdkJ6W7hCRaezE=.p12",
+          "storePassword": "0000001B136A1E85DC9B0109452D77CE3BDBAC1E4D3438B8D8F4667743101FCE70A60F77396F641731112A"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "app",
+      "srcPath": "./app",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "AppAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "AppAbility_label",
+      "value": "CloudGamesLauncher"
+    },
+    {
+      "name": "REASON_INTERNET_PERMISSION",
+      "value": "联网"
+    },
+    {
+      "name": "REASON_GET_NETWORK_INFO",
+      "value": "获取网络信息"
+    },
+    {
+      "name": "REASON_KEEP_BACKGROUND_RUNNING",
+      "value": "后台运行"
+    }
+  ]
+}
