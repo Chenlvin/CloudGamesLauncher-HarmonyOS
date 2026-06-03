@@ -4,8 +4,6 @@
 
 HarmonyOS 云游戏聚合应用
 
-<img src="./screenshots/icon.png" width="120"/>
-
 ![HarmonyOS](https://img.shields.io/badge/HarmonyOS-6.0-blue)
 ![ArkTS](https://img.shields.io/badge/ArkTS-API23-orange)
 
